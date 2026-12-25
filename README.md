@@ -1,0 +1,60 @@
+# PostPet DS: English translation
+
+A fan-made English translation of **PostPet DS: Yumemiru Momo to Fushigi no Pen**
+("Dreaming Momo and the Mystery Pen"), a Japan-only Nintendo DS game from 2009.
+
+![Title screen](images/title.png) ![Prologue](images/prologue.png)
+![User registration](images/register.png) ![Name entry](images/name.png)
+
+## What is translated
+
+- **Text:** the story, dialogue, items, mail and help text.
+- **Graphics:** most menus, buttons, labels and badges that are drawn as pictures.
+- **Keyboard:** the name keyboard opens on English letters.
+
+The title logo is left in Japanese on purpose.
+
+## How to play
+
+You need your own copy of the Japanese game. **No ROM is included here, so please don't ask for one.**
+
+| Original ROM | |
+|---|---|
+| Size | 67,108,864 bytes |
+| CRC32 | `0F22B399` |
+| SHA-1 | `d73a853815fea8e954a32f1c1a1832909b5556c6` |
+
+1. Download the `.bps` file from the [`patch`](patch) folder.
+2. Open a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser or Floating IPS.
+3. Choose your original ROM and the patch, then apply it.
+4. Play the new ROM in a DS emulator. It was tested with DeSmuME; it has not been tested on a real DS.
+
+If you have Python 3, you can use the included script instead:
+
+    python3 apply_bps.py "PostPet DS (Japan).nds" patch/postpet-ds-english-v1.0.bps "PostPet DS (English).nds"
+
+The patched ROM should be 58,129,096 bytes with CRC32 `1863D51C`. It is smaller than the original because the empty space at the end is left out.
+
+## Known issues
+
+- A few small graphics are still in Japanese, such as a label on the laptop screen.
+- Some shop dialogue later in the game has been reported as still in Japanese.
+- The first line on the registration screen runs slightly past its text box.
+- The whole game has not been played through in English yet, so later parts may have problems. Save often.
+- Savestates only work with the version they were made in.
+
+Found a bug or some leftover Japanese? Please open an [issue](../../issues) and say where you were in the game. A screenshot helps a lot.
+
+## Changes
+
+- **v1.0:** First release.
+
+## Credits
+
+- **fursoftware:** project
+- **Claude (Anthropic):** translation, programming and testing
+- **M PLUS Rounded 1c** (SIL Open Font License), used for lettering in the graphics
+- **DeSmuME**, used for testing
+
+This is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by So-net, Marvelous or AlphaDream.
+PostPet and the original game belong to their respective owners.

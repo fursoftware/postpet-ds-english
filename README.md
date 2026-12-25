@@ -31,9 +31,9 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 
 If you have Python 3, you can use the included script instead:
 
-    python3 apply_bps.py "PostPet DS (Japan).nds" patch/postpet-ds-english-v1.2.bps "PostPet DS (English).nds"
+    python3 apply_bps.py "PostPet DS (Japan).nds" patch/postpet-ds-english-v1.3.bps "PostPet DS (English).nds"
 
-The patched ROM should be 58,129,096 bytes with CRC32 `34377303`. It is smaller than the original because the empty space at the end is left out.
+The patched ROM should be 58,129,096 bytes with CRC32 `F00E0D0A`. It is smaller than the original because the empty space at the end is left out.
 
 ## Known issues
 
@@ -46,6 +46,7 @@ Found a bug or some leftover Japanese? Please open an [issue](../../issues) and 
 
 ## Changes
 
+- **v1.3:** Fixed letters from characters being cut off at the bottom of the page after PicMemo requests. Some were reworded slightly to fit.
 - **v1.2:** Translated the leftover Japanese graphics: PicMemo camera, album and trade menus, pet status labels, prompts, and the pictures in the help guide. Fixed trade messages that ran out of their box. Fixed a graphics loading fault in v1.0 and v1.1 that could leave some screens black.
 - **v1.1:** Fixed text running past its box on the registration screen.
 - **v1.0:** First release.

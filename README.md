@@ -3,8 +3,13 @@
 A fan-made English translation of **PostPet DS: Yumemiru Momo to Fushigi no Pen**
 ("Dreaming Momo and the Mystery Pen"), a Japan-only Nintendo DS game from 2009.
 
-![Title screen](images/title.png) ![Prologue](images/prologue.png)
-![User registration](images/register.png) ![Name entry](images/name.png)
+| Petting | Bath time | Feeding a snack |
+|:---:|:---:|:---:|
+| ![Petting Momo on the care screen](images/petting.png) | ![Washing Momo in the bath](images/bath.png) | ![Giving Momo a Caesar Salad](images/snack.png) |
+| **Talking to Tetsu** | **Shopping at Fashion D&G** | **Decorating your room** |
+| ![Tetsu, the patisserie owner, talking](images/tetsu.png) | ![The clothes shop and its item list](images/shop.png) | ![A room with pink furniture](images/room.png) |
+| **Title screen** | **Story** | **Name entry** |
+| ![Title screen](images/title.png) | ![Prologue](images/prologue.png) | ![English name keyboard](images/name.png) |
 
 ## What is translated
 
@@ -24,10 +29,10 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 | CRC32 | `0F22B399` |
 | SHA-1 | `d73a853815fea8e954a32f1c1a1832909b5556c6` |
 
-1. Download the `.bps` file from the [`patch`](patch) folder.
+1. Download the `.bps` file from the [latest release](../../releases/latest).
 2. Open a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser or Floating IPS.
 3. Choose your original ROM and the patch, then apply it.
-4. Play the new ROM in a DS emulator. It was tested with DeSmuME; it has not been tested on a real DS.
+4. Play the new ROM in a DS emulator or on a real DS with a flashcart. Most testing was done in DeSmuME.
 
 If you have Python 3, you can use the included script instead:
 
@@ -38,7 +43,6 @@ The patched ROM should be 58,125,000 bytes with CRC32 `F5F02D4F`. It is smaller 
 ## Known issues
 
 - A few signs drawn into the scenery may still be in Japanese.
-- Some shop dialogue later in the game has been reported as still in Japanese.
 - The whole game has not been played through in English yet, so later parts may have problems. Save often.
 - Savestates only work with the version they were made in.
 

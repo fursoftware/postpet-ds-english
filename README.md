@@ -31,15 +31,14 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 
 If you have Python 3, you can use the included script instead:
 
-    python3 apply_bps.py "PostPet DS (Japan).nds" patch/postpet-ds-english-v1.0.bps "PostPet DS (English).nds"
+    python3 apply_bps.py "PostPet DS (Japan).nds" patch/postpet-ds-english-v1.1.bps "PostPet DS (English).nds"
 
-The patched ROM should be 58,129,096 bytes with CRC32 `1863D51C`. It is smaller than the original because the empty space at the end is left out.
+The patched ROM should be 58,129,096 bytes with CRC32 `D3552C9E`. It is smaller than the original because the empty space at the end is left out.
 
 ## Known issues
 
 - A few small graphics are still in Japanese, such as a label on the laptop screen.
 - Some shop dialogue later in the game has been reported as still in Japanese.
-- The first line on the registration screen runs slightly past its text box.
 - The whole game has not been played through in English yet, so later parts may have problems. Save often.
 - Savestates only work with the version they were made in.
 
@@ -47,6 +46,7 @@ Found a bug or some leftover Japanese? Please open an [issue](../../issues) and 
 
 ## Changes
 
+- **v1.1:** Fixed text running past its box on the registration screen.
 - **v1.0:** First release.
 
 ## Credits
